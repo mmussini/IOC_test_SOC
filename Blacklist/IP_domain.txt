@@ -211,6 +211,7 @@ app-klarna.mesh-hamburg.de
 app.furniturecenter.me
 app.guzzo.be
 app.qawafil-eg.com
+app.siclave.pt
 app.wexko.homes
 app2-update2.site
 appacessousario.lebensimpulse.ch
@@ -251,7 +252,6 @@ assistenzappagopagouv.sviluppo.host
 att.umgtrk.co
 attivazione-id-sistema-e.kurhessische-gesellschaft-kassel.de
 attivazione.poseas.online
-atwic.in
 au-club.top
 au72nuxzv2.ufs.sh
 audioza.cyou
@@ -531,6 +531,7 @@ client2.tindwononidehub.com
 clientintessanpaolo.justns
 clientintessanpaolo.justns.ru
 climagateindustries.nl
+clk-s-greatestcl27.rightsiz.shop
 cloacpae.ddnsfree.com
 cloud-eee5.sfo3.digitaloceanspaces.com
 cloud-hhh6.sfo3
@@ -582,7 +583,6 @@ copral.co
 coredatafye.com
 corlmaslfrt.sfo3.cdn.digitaloceanspaces.com
 corosanpietroinformis.it
-corporativo.implantartelecom.com.br
 correios.aplicativo-br.com
 cottondreams.org
 courrierappca.netsons.org
@@ -1130,7 +1130,6 @@ immersion-vtt-morvan.fr
 imobile.services
 imobilelite.in
 imobileservices.online
-implantartelecom.com.br
 inar.it.com
 inconsk.cyou
 indandhraagro.com
@@ -1158,11 +1157,9 @@ ingh9dv.sicurezzaposta
 ingh9dv.sicurezzaposta.app
 ingitsedrvizio.justns.ru
 ingluqp.sicurezzaposta.app
-ingpwhb0a03.sicurezzaposta.app
 ingqqlc.sicurezzaposta
 ingqqlc.sicurezzaposta.app
 ingservizio-it.1wp.site
-ingwc7bjeju.sicurezzaposta.app
 inovare.life
 inps-utenti2026.it
 inps-web.it
@@ -1368,6 +1365,7 @@ laclassdesetudes.jdevcloud.com
 lamiaapppagoverif.crabdance.com
 lamsdlmepr.tor1.cdn.digitaloceanspaces.com
 lanhsin.eu
+lapshr1.shop
 latrrcdfd.cc
 lauau1l0todqhz6-abrcdxnsgcsuvrs.campaign-view.com
 laundrysyndicserai.com
@@ -1542,6 +1540,7 @@ maxgrowthfinance.com
 maxrew.space
 mazaya--6aec84de023211f18b8b42dde27851f2.web.val.run
 mc.333.autos
+mcafee-total-protection-ikwnohjdymfrknznxdza.christianfaithplace.com
 mcafee.sjv.io
 mdoganahsap.com
 mea7dnbknwbh.systeme.io
@@ -1583,6 +1582,7 @@ minily.org
 minio-api.ultra-cl-test.robcospa.com
 ministero-italia.com
 ministerodellaculturahomepage.gaussou.online
+mintrega.shop
 minty-foamex.com
 miravaconsultores.com
 mirjh.com
@@ -1646,6 +1646,7 @@ mybrt-go.eu.cc
 myccerrajeria.com.ar
 myclickfunnels.com
 mycsacountswis1.jdevcloud.com
+myfranchiseman.com
 myftpupload.com
 myhomecard.xyz
 myicuser.in
@@ -1794,6 +1795,7 @@ onedrive.new-projctdocz.cfd
 onefunnydog.com
 online.unicreditcorporate.it.qi2go.com
 onlineapplicationlogs.s3.amazonaws.com
+onlineresolut.com
 onlinesafetyall.com
 onlyosun.ooguy.com
 openai-chatgpt-login.klaravirnich.com
@@ -1922,6 +1924,7 @@ pburl.link
 pcmainecia.ddnsfree.com
 pcvmts3.kozow.com
 pdf-viewer-ccff92fd.eastus.cloudapp.azure.com
+pdfonline-d5b53b2f.eastus2.cloudapp.azure.com
 pdfonline.lat
 peachmuseum.live
 pecwebmail.eu
@@ -2064,7 +2067,6 @@ qr-codes.io
 qr-r-8e62852a.s3.us-east-1.amazonaws.com
 qslmqsmlqs.hosted.phplist.com
 qthbfuumq.protezione.app
-qualicorpcorridadopovo.com.br
 quarterball.info
 quickiz.com
 quipier.com
@@ -2176,6 +2178,7 @@ s-dfango-27kgf.bacherprofess.co.uk
 s-dfango-7akpd.significants.co.uk
 s-dfango-fjind.newfastlines.com
 s-greatestcl19.rainwaters.click
+s-greatestcl27.rightsiz.shop
 s-greatestcl43.solidway.shop
 s0nik.net
 s1106826.ha003.t.mydomain.zone
@@ -2388,6 +2391,7 @@ shieldprotectzerofantastic.autos
 shieshan.ydns.eu
 shorted.cyou
 shorten.ee
+siclave.pt
 sicurezza-dcz.onthewifi.com
 sicurezzaposta.app
 sidialiitalie.jdevcloud.com
@@ -2483,7 +2487,6 @@ ssnrit.fit
 ssnrn.com
 ssnro.com
 ssnrr.com
-ssnru.com
 ssnrv.com
 ssnrx.com
 ssnrz.com
@@ -2527,6 +2530,7 @@ stradaita.digital
 stradavoilazione.cloudaccess.host
 stripcil.cyou
 structure-cause.unicornplatform.page
+stubstituteintake.skin
 studfdu.cyou
 studio-cf.com
 studioanansi.tv
@@ -2768,7 +2772,6 @@ vals.bumbleshrimp.com
 vass.ooguy.com
 vass2025.casacam.net
 vavillacesme.com
-vbnp.eu.cc
 veio.work
 velvetcrest.live
 velvetpaw2031.cfd
@@ -2851,7 +2854,6 @@ webmail-cpsess-traffic-bal-xxx.vercel.app
 webmail-sanita-toscana-it.vercel.app
 webmail.gruptesi.cat
 webmailcpanelcleaner.remotemail.ai
-webmails.up.railway.app
 webnotiziepagopa.is-certified.com
 websecurezone.com
 webserver-auth.b-cdn.net
@@ -2912,8 +2914,6 @@ ww3-ledger.com
 wwl.pho.mybluehost.me
 www-fatturazione-aruba-app-loginsecure.secur-de.com
 www-ing-nuyi.emailsview.app
-www-ing-w65l.sicurezzaposta.app
-www-ing8f1q.sicurezzaposta.app
 www.06888kk.app
 www.15base.net
 www.24418.lgbt
@@ -2964,6 +2964,7 @@ www.ankarayerelbakis.com
 www.aohportfolio.com
 www.ape-italia.it
 www.apex-eve.com
+www.app.siclave.pt
 www.appshere.cfd
 www.arcanis.beer
 www.auricmorrow.vip
@@ -3229,6 +3230,7 @@ www.nw126.top
 www.nxit.us.cc
 www.nyccumdumps.com
 www.omofuna.wiki
+www.onlineresolut.com
 www.onlinesafetyall.com
 www.opblvw.info
 www.oraminetrading.com
@@ -3393,7 +3395,6 @@ www.ssnrit.fit
 www.ssnrn.com
 www.ssnro.com
 www.ssnrr.com
-www.ssnru.com
 www.ssnrv.com
 www.ssnrx.com
 www.ssnrz.com
@@ -3488,6 +3489,7 @@ www.yaxin000.com
 www.yfyl1.com
 www.yk-vip.com.cn
 www.yorelis.com
+www.yorinex.com
 www.yourmoneymenders.org
 www.yshkj02.top
 www.z1p8t.com
